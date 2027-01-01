@@ -1,0 +1,13 @@
+group,nodules,malignant,model,auroc
+under 8 mm,506,10,size,0.60403
+under 8 mm,506,10,res_att,0.90755
+under 8 mm,506,10,mbv2_att,0.89414
+under 8 mm,506,10,resnet18,0.89605
+8 to 15 mm,485,42,size,0.68274
+8 to 15 mm,485,42,res_att,0.80962
+8 to 15 mm,485,42,mbv2_att,0.80396
+8 to 15 mm,485,42,resnet18,0.78994
+over 15 mm,170,57,size,0.66201
+over 15 mm,170,57,res_att,0.85989
+over 15 mm,170,57,mbv2_att,0.84439
+over 15 mm,170,57,resnet18,0.77727
