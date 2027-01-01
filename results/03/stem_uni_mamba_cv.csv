@@ -1,0 +1,6 @@
+model,family,fold,params_M,auroc,auprc,acc,sens,spec,sens_at_spec90
+stem_uni_mamba,Ablation,0,0.8089,0.88661,0.45236,0.88779,0.67568,0.90461,0.68919
+stem_uni_mamba,Ablation,1,0.8089,0.85202,0.37501,0.86273,0.57955,0.88866,0.55682
+stem_uni_mamba,Ablation,2,0.8089,0.88299,0.49506,0.8682,0.5566,0.90706,0.58491
+stem_uni_mamba,Ablation,3,0.8089,0.89242,0.46067,0.90196,0.56944,0.92865,0.61111
+stem_uni_mamba,Ablation,4,0.8089,0.88824,0.4985,0.88834,0.59434,0.9224,0.66981

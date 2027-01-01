@@ -1,0 +1,6 @@
+model,family,fold,params_M,auroc,auprc,acc,sens,spec,sens_at_spec90
+hyb_parallel,Transformer-Mamba hybrid,0,1.0911,0.8895,0.44005,0.88779,0.66216,0.90568,0.68919
+hyb_parallel,Transformer-Mamba hybrid,1,1.0911,0.86371,0.3723,0.8694,0.57955,0.89594,0.57955
+hyb_parallel,Transformer-Mamba hybrid,2,1.0911,0.8732,0.4948,0.8682,0.66038,0.89412,0.66038
+hyb_parallel,Transformer-Mamba hybrid,3,1.0911,0.90906,0.46893,0.88132,0.66667,0.89855,0.66667
+hyb_parallel,Transformer-Mamba hybrid,4,1.0911,0.89038,0.52637,0.88541,0.56604,0.9224,0.66038

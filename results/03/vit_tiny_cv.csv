@@ -1,0 +1,6 @@
+model,family,fold,params_M,auroc,auprc,acc,sens,spec,sens_at_spec90
+vit_tiny,Transformer,0,5.8195,0.84347,0.29143,0.84409,0.64865,0.85959,0.54054
+vit_tiny,Transformer,1,5.8195,0.83445,0.3723,0.7979,0.68182,0.80853,0.53409
+vit_tiny,Transformer,2,5.8195,0.84004,0.38798,0.79498,0.72642,0.80353,0.45283
+vit_tiny,Transformer,3,5.8195,0.80215,0.32246,0.86481,0.54167,0.89075,0.52778
+vit_tiny,Transformer,4,5.8195,0.84042,0.45799,0.80215,0.64151,0.82077,0.58491
