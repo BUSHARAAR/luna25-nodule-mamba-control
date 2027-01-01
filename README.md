@@ -1,6 +1,6 @@
-# Compact multi-plane attention networks for lung nodule malignancy on low-dose CT
+# TriPA-Net: a lightweight tri-plane attention network for lung nodule malignancy prediction in low-dose CT
 
-Code for the manuscript "Compact multi-plane attention networks for lung nodule malignancy on low-dose CT: a controlled test of Mamba blocks, nodule size and int8 conversion" (A. R. Bushara, in preparation).
+Code for the manuscript "TriPA-Net: A Lightweight Tri-Plane Attention Network for Lung Nodule Malignancy Prediction in Low-Dose CT with a Controlled Evaluation of Mamba Blocks" (Bushara A. R. and Rahul Krishnan, in preparation).
 
 Research code only. It is not a medical device and must not be used for clinical decisions.
 
@@ -53,4 +53,4 @@ No images, labels, masks or trained weights are stored here. Get the data from t
 
 ## Contact
 
-A. R. Bushara, Lincoln University College, Malaysia, and KMEA Engineering College, Kerala, India
+Bushara A. R., Lincoln University College, Malaysia, and KMEA Engineering College, Kerala, India
