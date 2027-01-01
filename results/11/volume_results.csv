@@ -1,0 +1,55 @@
+set,score,metric,value,lo,hi
+development,size from crop,auroc,0.82621,0.8031,0.85014
+development,size from crop,auprc,0.3626,0.32014,0.42271
+development,size from crop,sens_at_spec90,0.47861,0.42146,0.54178
+development,mask diameter,auroc,0.81574,0.7922,0.84006
+development,mask diameter,auprc,0.30198,0.26579,0.36729
+development,mask diameter,sens_at_spec90,0.46228,0.39078,0.53015
+development,mask volume,auroc,0.8232,0.7998,0.84752
+development,mask volume,auprc,0.32779,0.28989,0.39376
+development,mask volume,sens_at_spec90,0.45595,0.39821,0.52955
+development,main,auroc,0.87318,0.85313,0.89236
+development,main,auprc,0.4769,0.43229,0.53576
+development,main,sens_at_spec90,0.64673,0.59014,0.69347
+development,main + volume,auroc,0.8842,0.8667,0.90161
+development,main + volume,auprc,0.49001,0.44605,0.54765
+development,main + volume,sens_at_spec90,0.64117,0.58227,0.69411
+development,edge,auroc,0.87273,0.85371,0.89158
+development,edge,auprc,0.43187,0.38978,0.49413
+development,edge,sens_at_spec90,0.59586,0.54476,0.6557
+development,edge + volume,auroc,0.87889,0.86201,0.89643
+development,edge + volume,auprc,0.44738,0.40453,0.50947
+development,edge + volume,sens_at_spec90,0.58532,0.53525,0.64871
+development,ResNet18,auroc,0.84712,0.82729,0.86672
+development,ResNet18,auprc,0.39525,0.35451,0.45372
+development,ResNet18,sens_at_spec90,0.53036,0.47514,0.58461
+development,ResNet18 + volume,auroc,0.86378,0.84444,0.88346
+development,ResNet18 + volume,auprc,0.42503,0.38281,0.48541
+development,ResNet18 + volume,sens_at_spec90,0.55844,0.50344,0.62062
+test,size from crop,auroc,0.82253,0.77386,0.86947
+test,size from crop,auprc,0.39993,0.30011,0.52005
+test,size from crop,sens_at_spec90,0.49541,0.38259,0.6389
+test,mask diameter,auroc,0.79473,0.74209,0.84546
+test,mask diameter,auprc,0.29318,0.2178,0.40242
+test,mask diameter,sens_at_spec90,0.41284,0.28098,0.55906
+test,mask volume,auroc,0.79965,0.74915,0.84877
+test,mask volume,auprc,0.33448,0.245,0.4528
+test,mask volume,sens_at_spec90,0.45872,0.3125,0.57692
+test,main,auroc,0.89968,0.86597,0.92897
+test,main,auprc,0.58577,0.48289,0.68319
+test,main,sens_at_spec90,0.7052,0.60444,0.79315
+test,main + volume,auroc,0.88567,0.84723,0.92006
+test,main + volume,auprc,0.5751,0.4732,0.67473
+test,main + volume,sens_at_spec90,0.64526,0.5509,0.75064
+test,edge,auroc,0.89856,0.86789,0.92635
+test,edge,auprc,0.55106,0.4458,0.65097
+test,edge,sens_at_spec90,0.66361,0.55277,0.76634
+test,edge + volume,auroc,0.88547,0.84877,0.91864
+test,edge + volume,auprc,0.54934,0.44203,0.65
+test,edge + volume,sens_at_spec90,0.64771,0.5292,0.751
+test,ResNet18,auroc,0.88317,0.85026,0.91316
+test,ResNet18,auprc,0.48052,0.38695,0.58467
+test,ResNet18,sens_at_spec90,0.64587,0.52474,0.74375
+test,ResNet18 + volume,auroc,0.87084,0.83361,0.90501
+test,ResNet18 + volume,auprc,0.48844,0.39235,0.59219
+test,ResNet18 + volume,sens_at_spec90,0.61101,0.50909,0.72559

@@ -1,0 +1,11 @@
+set,score,matched_malignant,malignant,auroc,lo,hi
+development,mask volume,420,446,0.56948,0.55321,0.58454
+development,mask diameter,420,446,0.51535,0.47414,0.55516
+development,main,420,446,0.7862,0.7536,0.81729
+development,edge,420,446,0.76873,0.7317,0.80081
+development,ResNet18,420,446,0.72661,0.69642,0.75513
+test,mask volume,104,109,0.57118,0.54208,0.59904
+test,mask diameter,104,109,0.49538,0.41857,0.56896
+test,main,104,109,0.84879,0.80685,0.88241
+test,edge,104,109,0.84203,0.79743,0.88133
+test,ResNet18,104,109,0.80232,0.74963,0.844

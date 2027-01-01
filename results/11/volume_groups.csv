@@ -1,0 +1,25 @@
+set,group,nodules,malignant,score,auroc
+development,under 100 mm3,2077,26,mask volume,0.62937
+development,under 100 mm3,2077,26,main,0.77457
+development,under 100 mm3,2077,26,edge,0.83435
+development,under 100 mm3,2077,26,ResNet18,0.75163
+development,100 to 300 mm3,1460,82,mask volume,0.61823
+development,100 to 300 mm3,1460,82,main,0.81202
+development,100 to 300 mm3,1460,82,edge,0.80042
+development,100 to 300 mm3,1460,82,ResNet18,0.763
+development,over 300 mm3,1465,338,mask volume,0.62902
+development,over 300 mm3,1465,338,main,0.7885
+development,over 300 mm3,1465,338,edge,0.76037
+development,over 300 mm3,1465,338,ResNet18,0.7335
+test,under 100 mm3,527,13,mask volume,0.68258
+test,under 100 mm3,527,13,main,0.85905
+test,under 100 mm3,527,13,edge,0.87035
+test,under 100 mm3,527,13,ResNet18,0.86037
+test,100 to 300 mm3,312,23,mask volume,0.65473
+test,100 to 300 mm3,312,23,main,0.84879
+test,100 to 300 mm3,312,23,edge,0.84469
+test,100 to 300 mm3,312,23,ResNet18,0.82085
+test,over 300 mm3,322,73,mask volume,0.67891
+test,over 300 mm3,322,73,main,0.85807
+test,over 300 mm3,322,73,edge,0.84287
+test,over 300 mm3,322,73,ResNet18,0.81263
