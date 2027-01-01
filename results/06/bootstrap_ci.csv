@@ -1,0 +1,13 @@
+model,metric,value,lo,hi
+res_att,auroc,0.87318,0.8536,0.89343
+res_att,auprc,0.4769,0.43055,0.53431
+res_att,sens_at_spec90,0.64673,0.59069,0.69393
+mbv2_att,auroc,0.87273,0.85338,0.8907
+mbv2_att,auprc,0.43187,0.38958,0.49394
+mbv2_att,sens_at_spec90,0.59586,0.54223,0.65516
+res_xmamba_trans_att,auroc,0.85888,0.8372,0.88055
+res_xmamba_trans_att,auprc,0.46299,0.41659,0.52354
+res_xmamba_trans_att,sens_at_spec90,0.63376,0.58222,0.68542
+resnet18,auroc,0.84712,0.82565,0.86744
+resnet18,auprc,0.39525,0.34975,0.45241
+resnet18,sens_at_spec90,0.53036,0.4704,0.58245
